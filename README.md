@@ -27,7 +27,7 @@
 
 **🤝 Connect With Me**
 
-- GitHub: [https://github.com/saket07yadav](https://github.com/saket07yadav)
-- LinkedIn: [https://www.linkedin.com/in/saket-yadav](https://www.linkedin.com/in/saket-yadav)
+- GitHub: (https://github.com/saket07yadav)
+- LinkedIn: (https://www.linkedin.com/in/saket-yadav-48a305317)
 
 ✨ *Learning continuously, analysing deeply, and turning data into decisions.*
